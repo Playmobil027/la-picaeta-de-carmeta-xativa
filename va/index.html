@@ -75,7 +75,8 @@ header{position:absolute;inset:0 0 auto 0;z-index:30;display:flex;align-items:ce
 .logo b{font-family:var(--d);font-weight:400;font-size:1.35rem;display:block}
 .logo small{font-size:.74rem;font-weight:500;letter-spacing:.01em;display:block;opacity:.85;margin-top:2px}
 header nav{display:none}
-header .btn{margin-left:auto;min-height:42px;padding:.35em 1.05em;font-size:.95rem}
+header .idioma{margin-left:auto;margin-right:0;min-height:42px;display:inline-flex;align-items:center;padding:.2em .6em}
+header .btn{margin-left:0;min-height:42px;padding:.35em 1.05em;font-size:.95rem}
 
 /* hero */
 .hero{background:var(--choc);padding:84px 5vw 40px;position:relative}
@@ -216,6 +217,7 @@ footer small{opacity:.7}
   .barra{display:none}
   header{padding:18px 5vw}
   header nav{display:flex;gap:26px;margin-left:auto;font-weight:700}
+  header .idioma{margin-left:0}
   header nav a{text-decoration:none}
   header nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px}
   header .btn{margin-left:0}
@@ -249,6 +251,7 @@ footer small{opacity:.7}
   .btn{transition:none}
 }
 #mapa iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+.idioma{margin-left:auto;margin-right:12px;font-weight:700;font-size:.85rem;text-decoration:none;border:2px solid currentColor;border-radius:4px;padding:.35em .6em;color:inherit}
 </style>
 <link rel="preload" href="/fonts/Figtree-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Gloock-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -262,6 +265,7 @@ footer small{opacity:.7}
   </a>
   <nav aria-label="Principal"><a href="#carta">Carta</a><a href="#reservar">Reserva</a><a href="#opiniones">Opinions</a><a href="#donde">Horari i on som</a></nav>
   <a class="btn crema" href="https://wa.me/34619511971?text=Hola%2C%20voldria%20reservar%20taula%20a%20La%20Picaeta%20de%20Carmeta">Reserva</a>
+<a class="idioma" href="/" hreflang="es" lang="es" title="Ver en castellano">ES</a>
 </header>
 
 <main>
